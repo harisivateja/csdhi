@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/csdhi/static/css/main.bf3e2afe.css",
+    "main.js": "/csdhi/static/js/main.0fdeac7e.js",
+    "index.html": "/csdhi/index.html",
+    "main.bf3e2afe.css.map": "/csdhi/static/css/main.bf3e2afe.css.map",
+    "main.0fdeac7e.js.map": "/csdhi/static/js/main.0fdeac7e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf3e2afe.css",
+    "static/js/main.0fdeac7e.js"
+  ]
+}
